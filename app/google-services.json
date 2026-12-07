@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066853149503",
+    "project_id": "studentmarket-195eb",
+    "storage_bucket": "studentmarket-195eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066853149503:android:e2224f6d06c1e8d65f018a",
+        "android_client_info": {
+          "package_name": "com.example.studentmarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKSp4zy87_FReUmfoAduLJZ78aVfQVJZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
